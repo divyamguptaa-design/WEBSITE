@@ -1,0 +1,16 @@
+<svg width="180" height="46" viewBox="0 0 180 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="8" width="28" height="28" rx="14" fill="url(#paint0_linear)"/>
+  <path d="M16 14L19.8 21.2L28 22L22 27.2L23.8 35L16 30.6L8.2 35L10 27.2L4 22L12.2 21.2L16 14Z" fill="white"/>
+  <path d="M44 16.2H55.8V20.2H50.5V31H45.3V20.2H44V16.2Z" fill="white"/>
+  <path d="M57.6719 31V16.2H68.5519V20.04H62.8319V21.84H67.8719V25.52H62.8319V27.16H68.7519V31H57.6719Z" fill="white"/>
+  <path d="M70.9141 31V16.2H76.0741V26.92H82.1541V31H70.9141Z" fill="white"/>
+  <path d="M84.0742 31V16.2H89.2342V21.54H93.7742V16.2H98.9342V31H93.7742V25.78H89.2342V31H84.0742Z" fill="white"/>
+  <path d="M101.242 31V16.2H109.062C112.602 16.2 114.762 17.98 114.762 20.82C114.762 22.52 113.922 23.88 112.482 24.56C114.322 25.18 115.402 26.64 115.402 28.66C115.402 31.96 112.942 34 108.902 34H101.242V31ZM106.362 22.14H108.102C109.182 22.14 109.742 21.7 109.742 20.86C109.742 20.06 109.182 19.64 108.102 19.64H106.362V22.14ZM106.362 30.08H108.582C109.842 30.08 110.502 29.58 110.502 28.64C110.502 27.72 109.842 27.24 108.582 27.24H106.362V30.08Z" fill="white"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="1" y1="8" x2="32" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF67D7"/>
+      <stop offset="0.5" stop-color="#894FFF"/>
+      <stop offset="1" stop-color="#4AC4FF"/>
+    </linearGradient>
+  </defs>
+</svg>

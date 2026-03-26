@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@import "../styles/theme.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body), sans-serif;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(127, 82, 255, 0.45), transparent 24%),
+    radial-gradient(circle at 50% 18%, rgba(255, 255, 255, 0.16), transparent 20%),
+    linear-gradient(180deg, #2a066f 0%, #080d35 18%, #040927 52%, #030726 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.font-display {
+  font-family: var(--font-display), sans-serif;
+}
+
+.section-shell {
+  @apply relative mx-auto w-full max-w-[1180px] px-4 sm:px-6 lg:px-8;
+}
+
+.eyebrow {
+  font-family: var(--font-display), sans-serif;
+  @apply text-[11px] font-bold uppercase tracking-[0.35em] text-[#ff9ce9];
+}
+
+.panel {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)),
+    rgba(10, 16, 58, 0.82);
+  border: 1px solid var(--panel-border);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.cta-button {
+  font-family: var(--font-display), sans-serif;
+  @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold text-white transition duration-200;
+  background: linear-gradient(135deg, #a64fff 0%, #5f1dff 55%, #5bbcff 140%);
+  box-shadow: 0 14px 40px rgba(122, 66, 255, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.cta-button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+}
+
+.secondary-button {
+  font-family: var(--font-display), sans-serif;
+  @apply inline-flex items-center justify-center rounded-full border px-6 py-3 text-sm font-semibold text-white transition duration-200;
+  border-color: rgba(193, 186, 255, 0.28);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.secondary-button:hover {
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.starfield::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.95) 0 1px, transparent 1.6px),
+    radial-gradient(circle at 82% 10%, rgba(255, 255, 255, 0.95) 0 1px, transparent 1.6px),
+    radial-gradient(circle at 70% 42%, rgba(255, 255, 255, 0.75) 0 1px, transparent 1.4px),
+    radial-gradient(circle at 8% 65%, rgba(255, 255, 255, 0.55) 0 1px, transparent 1.4px),
+    radial-gradient(circle at 92% 58%, rgba(255, 255, 255, 0.75) 0 1px, transparent 1.8px),
+    radial-gradient(circle at 24% 80%, rgba(255, 255, 255, 0.6) 0 1px, transparent 1.6px);
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.orbit-ring {
+  position: absolute;
+  inset: 50%;
+  border-radius: 9999px;
+  border: 1px dashed rgba(151, 96, 255, 0.55);
+  transform: translate(-50%, -50%);
+}
+
+.world-grid {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}

@@ -1,0 +1,14 @@
+:root {
+  --bg: #040a2d;
+  --bg-soft: #0c1140;
+  --panel: rgba(20, 25, 78, 0.78);
+  --panel-strong: #171d5a;
+  --panel-border: rgba(168, 160, 255, 0.22);
+  --text-muted: #aeb7f0;
+  --purple: #8348ff;
+  --purple-strong: #5f1dff;
+  --pink: #ea4fff;
+  --cyan: #7de7ff;
+  --line: rgba(166, 121, 255, 0.55);
+  --shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+}
